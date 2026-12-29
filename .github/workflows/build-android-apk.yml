@@ -1,0 +1,99 @@
+name: Build and publish APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apk-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.13"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools
+
+      - name: Install Android build packages
+        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+
+      - name: Copy web app into Android assets
+        run: |
+          set -e
+          mkdir -p android/app/src/main/assets
+          cp index.html app.js styles.css manifest.webmanifest sw.js android/app/src/main/assets/
+          rm -rf android/app/src/main/assets/data android/app/src/main/assets/icons android/app/src/main/assets/vendor
+          cp -R data icons vendor android/app/src/main/assets/
+          test -f android/app/src/main/assets/index.html
+          test -f android/app/src/main/assets/app.js
+          test -f android/app/src/main/assets/vendor/leaflet.js
+          test -f android/app/src/main/assets/data/ports.json
+          test -f android/app/src/main/assets/data/official.json
+          test -f android/app/src/main/assets/icons/icon-192.png
+          python3 -c "import json;d=json.load(open('android/app/src/main/assets/data/ports.json'));p=d['ports'];print('ports:',len(p));assert len(p)>=60;ids={x['id'] for x in p};assert {'alexandria','damietta','portsaid','suez','safaga','hurghada'} <= ids"
+
+      - name: Build APK
+        run: |
+          set -e
+          BUILD=$(python3 -c "import json;print(json.load(open('version.json'))['build'])")
+          cd android
+          set -o pipefail
+          gradle --no-daemon :app:assembleDebug -Pvc=$BUILD -Pvn="1.0.$BUILD" 2>&1 | tee /tmp/build.log
+
+      - name: Sign APK with the app fixed key
+        run: |
+          set -e
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* 2>/dev/null | sort -V | tail -1)
+          echo "build-tools: $BT"
+          cp android/app/build/outputs/apk/debug/app-debug.apk unsigned.apk
+          "$BT/zipalign" -f -p 4 unsigned.apk aligned.apk
+          "$BT/apksigner" sign --ks android/app/keystore/shipradar-release.p12 \
+            --ks-type PKCS12 --ks-pass pass:ShipRadar_Ab7K9QX2mZ \
+            --ks-key-alias shipradar --key-pass pass:ShipRadar_Ab7K9QX2mZ \
+            --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true \
+            --out ship-radar.apk aligned.apk
+          DIGEST=$("$BT/apksigner" verify --print-certs ship-radar.apk | grep -i "SHA-256 digest" | head -1 | sed 's/.*digest: *//' | tr -d ':' | tr 'A-F' 'a-f')
+          echo "sha256: $DIGEST"
+          [ "$DIGEST" = "ad5bcab7b2c96c3475ccb5fa1a2f593eeb6f5fb3c5b6d55c1a3b4a861926d2e5" ] || { echo "unexpected signing key"; exit 1; }
+
+      - name: Check APK contents
+        run: |
+          set -e
+          unzip -l ship-radar.apk | grep -E "assets/(index.html|app.js|data/ports.json|vendor/leaflet.js|icons/icon-192.png)" || { echo "assets missing from APK"; exit 1; }
+          ls -lh ship-radar.apk
+
+      - name: Publish APK release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          BUILD=$(python3 -c "import json;print(json.load(open('version.json'))['build'])")
+          TAG="apk-build-$BUILD"
+          TITLE=$(python3 -c "import json;print('رادار السفن — نسخة '+str(json.load(open('version.json'))['build']))")
+          NOTES=$(python3 -c "import json;print(json.load(open('version.json'))['notes'])")
+          gh release create "$TAG" ./ship-radar.apk --repo "$GITHUB_REPOSITORY" --title "$TITLE" --notes "$NOTES" --latest \
+            || gh release upload "$TAG" ./ship-radar.apk --clobber --repo "$GITHUB_REPOSITORY"
+
+      - name: Print download link
+        run: echo "https://github.com/${GITHUB_REPOSITORY}/releases/latest/download/ship-radar.apk"
