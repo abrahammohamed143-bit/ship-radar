@@ -26,9 +26,11 @@ jobs:
         run: |
           set -e
           curl -L --fail -o /tmp/src.zip "${{ inputs.url }}"
-          unzip -q -o /tmp/src.zip -d .
-          # التوكن الافتراضي ممنوع يعدّل ملفات .github/workflows — نرجّعها زي ما هي
-          git checkout -- .github 2>/dev/null || true
+          rm -rf /tmp/src && mkdir -p /tmp/src
+          unzip -q -o /tmp/src.zip -d /tmp/src
+          # ملفات .github/workflows ممنوعة على التوكن الافتراضي، فمش بنلمسها خالص
+          rm -rf /tmp/src/.github
+          cp -R /tmp/src/. .
           ls -la
 
       - name: Commit and push
