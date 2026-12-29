@@ -1,0 +1,50 @@
+name: Import source archive
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: public zip url of the source archive
+        required: true
+      message:
+        description: commit message
+        required: false
+        default: import app source
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Unpack the archive over the repo
+        run: |
+          set -e
+          curl -L --fail -o /tmp/src.zip "${{ inputs.url }}"
+          unzip -q -o /tmp/src.zip -d .
+          ls -la
+
+      - name: Commit and push
+        run: |
+          set -e
+          git config user.name "Ship Radar Build"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+          else
+            git commit -m "${{ inputs.message }}"
+            git push origin HEAD:main
+          fi
+
+      - name: Trigger Pages deploy and APK build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref main || true
+          gh workflow run build-android-apk.yml --repo "$GITHUB_REPOSITORY" --ref main || true
