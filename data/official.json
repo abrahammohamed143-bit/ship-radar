@@ -1,0 +1,352 @@
+{
+ "generated_at": "2026-12-29T15:55:00Z",
+ "source": {
+  "name_ar": "شركة الإسكندرية للحاويات والشحن (ACCH)",
+  "url": "https://alexcont.com/berthing-situation/"
+ },
+ "terminals": [
+  {
+   "id": "alexandria",
+   "port_id": "alexandria",
+   "name_ar": "محطة الإسكندرية (ACCH)",
+   "updated": "8:00 AM on 29/12/2026",
+   "berthed": [
+    {
+     "name": "ARCHERFISH",
+     "line": "MLH",
+     "agent": "MLHC",
+     "eta": "26/12 0100",
+     "ata": "26/12 0220",
+     "atb": "26/12 1945",
+     "atw": "26/12 2000",
+     "etc": "29/12 0150"
+    },
+    {
+     "name": "CONTSHIP JOY",
+     "line": "MSC",
+     "agent": "MSC EGY",
+     "eta": "25/12 2035",
+     "ata": "27/12 1000",
+     "atb": "27/12 1230",
+     "atw": "27/12 1245",
+     "etc": "29/12 0630"
+    },
+    {
+     "name": "JORDANIA",
+     "line": "MLH",
+     "agent": "MLHC",
+     "eta": "27/12 1600",
+     "ata": "27/12 1350",
+     "atb": "27/12 1800",
+     "atw": "29/12 0045",
+     "etc": ""
+    },
+    {
+     "name": "MSC CHARLOTTE",
+     "line": "MSC",
+     "agent": "MSC EGY",
+     "eta": "27/12 1500",
+     "ata": "27/12 1415",
+     "atb": "",
+     "atw": "",
+     "etc": ""
+    },
+    {
+     "name": "GULBENIZ A",
+     "line": "ARK",
+     "agent": "ARKAS EGYPT",
+     "eta": "28/12 1000",
+     "ata": "28/12 1000",
+     "atb": "",
+     "atw": "",
+     "etc": ""
+    },
+    {
+     "name": "ALBIDDA Author:",
+     "line": "MIL",
+     "agent": "MED EGYPT",
+     "eta": "28/12 1200",
+     "ata": "28/12 1130",
+     "atb": "",
+     "atw": "",
+     "etc": ""
+    },
+    {
+     "name": "MICHEL A",
+     "line": "ARK",
+     "agent": "ARKAS EGYPT",
+     "eta": "29/12 0300",
+     "ata": "29/12 0330",
+     "atb": "",
+     "atw": "",
+     "etc": ""
+    },
+    {
+     "name": "MSC ELEONORA II",
+     "line": "MSC",
+     "agent": "MSC EGY",
+     "eta": "29/12 AM",
+     "ata": "",
+     "atb": "",
+     "atw": "",
+     "etc": ""
+    },
+    {
+     "name": "DANIEL A",
+     "line": "TRK",
+     "agent": "LATT",
+     "eta": "29/12 AM",
+     "ata": "",
+     "atb": "",
+     "atw": "",
+     "etc": ""
+    }
+   ],
+   "expected": [
+    {
+     "name": "MSC SHEILA F",
+     "line": "MSC",
+     "agent": "MSC EGY",
+     "eta": "30/12",
+     "ata": ""
+    },
+    {
+     "name": "EGY FUTURE",
+     "line": "MAH",
+     "agent": "MAHONEY",
+     "eta": "30/12",
+     "ata": ""
+    },
+    {
+     "name": "MEDKON M",
+     "line": "MED",
+     "agent": "MEDKON EGYPT",
+     "eta": "31/12 0001",
+     "ata": ""
+    },
+    {
+     "name": "RACHEL BORCHARD",
+     "line": "BOR",
+     "agent": "B&G",
+     "eta": "31/12",
+     "ata": ""
+    },
+    {
+     "name": "MED TEKIRDAG",
+     "line": "MSC",
+     "agent": "MSC EGY",
+     "eta": "31/12",
+     "ata": ""
+    },
+    {
+     "name": "MSC BANU III",
+     "line": "MSC",
+     "agent": "MSC EGY",
+     "eta": "31/12",
+     "ata": ""
+    },
+    {
+     "name": "MOLIVA",
+     "line": "MED",
+     "agent": "MEDKON EGYPT",
+     "eta": "02/01 2300",
+     "ata": ""
+    },
+    {
+     "name": "LIONFISH",
+     "line": "MLH",
+     "agent": "MLHC",
+     "eta": "04/01 0800",
+     "ata": ""
+    },
+    {
+     "name": "JOLLY ARGENTO",
+     "line": "MES",
+     "agent": "OCEAN EXPRESS",
+     "eta": "05/01 1130",
+     "ata": ""
+    },
+    {
+     "name": "MEHMET KAHVECI A",
+     "line": "ARK",
+     "agent": "ARKAS EGYPT",
+     "eta": "06/01 0800",
+     "ata": ""
+    },
+    {
+     "name": "AL BIDDA 2ND CALL",
+     "line": "MIL",
+     "agent": "MED EGYPT",
+     "eta": "06/01",
+     "ata": ""
+    },
+    {
+     "name": "MARTHA A",
+     "line": "ARK",
+     "agent": "ARKAS EGYPT",
+     "eta": "07/01 AM",
+     "ata": ""
+    },
+    {
+     "name": "MARIO A",
+     "line": "ARK",
+     "agent": "ARKAS EGYPT",
+     "eta": "07/01 AM",
+     "ata": ""
+    },
+    {
+     "name": "NAAMA BOR",
+     "line": "BOR",
+     "agent": "B&G",
+     "eta": "07/01",
+     "ata": ""
+    },
+    {
+     "name": "VIVIEN A",
+     "line": "ARK",
+     "agent": "ARKAS EGYPT",
+     "eta": "10/01 AM",
+     "ata": ""
+    },
+    {
+     "name": "JOLLY ORO",
+     "line": "MES",
+     "agent": "OCEAN EXPRESS",
+     "eta": "10/01 2200",
+     "ata": ""
+    },
+    {
+     "name": "GREENWAY II",
+     "line": "1220",
+     "agent": "",
+     "eta": "17/11",
+     "ata": ""
+    }
+   ]
+  },
+  {
+   "id": "dekheila",
+   "port_id": "alexandria",
+   "name_ar": "محطة الدخيلة (ACCH)",
+   "updated": "8:00 AM on 29/12/2026",
+   "berthed": [
+    {
+     "name": "LOUISE BOR",
+     "line": "BOR",
+     "agent": "B&G",
+     "eta": "27/12 0800",
+     "ata": "27/12 0830",
+     "atb": "27/12 1115",
+     "atw": "27/12 1130",
+     "etc": "27/12 2230"
+    },
+    {
+     "name": "WAN HAI 511",
+     "line": "WHL",
+     "agent": "GACE",
+     "eta": "29/12 0200",
+     "ata": "29/12 0200",
+     "atb": "",
+     "atw": "",
+     "etc": ""
+    },
+    {
+     "name": "SC MEMPHIS",
+     "line": "COL",
+     "agent": "COSCO",
+     "eta": "29/12 1500",
+     "ata": "",
+     "atb": "",
+     "atw": "",
+     "etc": ""
+    }
+   ],
+   "expected": [
+    {
+     "name": "MSC ABIDJAN",
+     "line": "MSC",
+     "agent": "MSC EGY",
+     "eta": "30/12",
+     "ata": ""
+    },
+    {
+     "name": "EGY FUTURE",
+     "line": "M.H",
+     "agent": "MAHONY",
+     "eta": "30/12",
+     "ata": ""
+    },
+    {
+     "name": "TB BRIGHT CITY",
+     "line": "MCL",
+     "agent": "FINMAR",
+     "eta": "30/12 1200",
+     "ata": ""
+    },
+    {
+     "name": "CHATTANOOGA",
+     "line": "ONE",
+     "agent": "ONEEGY",
+     "eta": "03/01",
+     "ata": ""
+    },
+    {
+     "name": "MSC ANZIO II",
+     "line": "MSC",
+     "agent": "MSC EGY",
+     "eta": "03/01",
+     "ata": ""
+    },
+    {
+     "name": "DELPHINUS",
+     "line": "FES",
+     "agent": "MECL",
+     "eta": "03/01",
+     "ata": ""
+    },
+    {
+     "name": "ZHONG CHENG CHANG LING",
+     "line": "MOH",
+     "agent": "SID",
+     "eta": "04/01 AM",
+     "ata": ""
+    },
+    {
+     "name": "SANKT-PETERBURG",
+     "line": "FES",
+     "agent": "MECL",
+     "eta": "07/01",
+     "ata": ""
+    },
+    {
+     "name": "MSC GISELLE",
+     "line": "MSC",
+     "agent": "MSC EGY",
+     "eta": "12/01",
+     "ata": ""
+    },
+    {
+     "name": "MSC LAGOS X",
+     "line": "MSC",
+     "agent": "MSC EGY",
+     "eta": "19/01",
+     "ata": ""
+    },
+    {
+     "name": "MSC VITA",
+     "line": "MSC",
+     "agent": "MSC EGY",
+     "eta": "28/01",
+     "ata": ""
+    },
+    {
+     "name": "MSC SARE ELENA",
+     "line": "MSC",
+     "agent": "MSC EGY",
+     "eta": "31/01",
+     "ata": ""
+    }
+   ]
+  }
+ ]
+}

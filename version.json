@@ -1,0 +1,6 @@
+{
+ "version": 1,
+ "build": 1,
+ "apk": "https://github.com/abrahammohamed143-bit/ship-radar/releases/latest/download/ship-radar.apk",
+ "notes": "أول نسخة: بحث عن مركب بالاسم أو MMSI، موقع حقيقي على الخريطة، تقدير وصولك لمينا تختاره، ومينا فيه المراكب اللي جواه واللي متوقع تدخلها."
+}
