@@ -27,6 +27,8 @@ jobs:
           set -e
           curl -L --fail -o /tmp/src.zip "${{ inputs.url }}"
           unzip -q -o /tmp/src.zip -d .
+          # التوكن الافتراضي ممنوع يعدّل ملفات .github/workflows — نرجّعها زي ما هي
+          git checkout -- .github 2>/dev/null || true
           ls -la
 
       - name: Commit and push
