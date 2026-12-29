@@ -99,9 +99,19 @@ def main() -> int:
          "updated": updated_before(2), "berthed": parse_table(tables[2], False), "expected": parse_table(tables[3], True)},
     ]
     total = sum(len(t["berthed"]) for t in terminals)
-    if total == 0:
-        print("خطأ: مفيش ولا مركب اتقرأ — مش بكتبش حاجة", file=sys.stderr)
+    expected_total = sum(len(t["expected"]) for t in terminals)
+    # لو الجدول رجع فاضي أو ناقص، بنفشل بصوت عالي (exit 1) عشان الـ Action يبان أحمر
+    # وماحدش يعرض قايمة قديمة كأنها النهاردة.
+    if total < 3:
+        print(f"خطأ: عدد المراكب على الأرصفة {total} — الجدول مش مقروء، مش بكتبش حاجة", file=sys.stderr)
         return 1
+    if expected_total == 0:
+        print("خطأ: جدول المتوقع رجع فاضي — مش بكتبش حاجة", file=sys.stderr)
+        return 1
+    for t in terminals:
+        if not t["berthed"] and not t["expected"]:
+            print(f"خطأ: محطة {t['id']} رجعت فاضية خالص — مش بكتبش حاجة", file=sys.stderr)
+            return 1
 
     data = {
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -109,8 +119,7 @@ def main() -> int:
         "terminals": terminals,
     }
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"كتبت {OUT.name}: {total} مركب على الأرصفة + "
-          f"{sum(len(t['expected']) for t in terminals)} متوقع")
+    print(f"كتبت {OUT.name}: {total} مركب على الأرصفة + {expected_total} متوقع")
     return 0
 
 
