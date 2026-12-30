@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T05:55:48Z",
+ "generated_at": "2026-12-30T07:08:14Z",
  "source": {
   "name_ar": "شركة الإسكندرية للحاويات والشحن (ACCH)",
   "url": "https://alexcont.com/berthing-situation/"
@@ -9,28 +9,8 @@
    "id": "alexandria",
    "port_id": "alexandria",
    "name_ar": "محطة الإسكندرية (ACCH)",
-   "updated": "8:00 AM on 29/12/2026",
+   "updated": "8:00 AM on 30/12/2026",
    "berthed": [
-    {
-     "name": "ARCHERFISH",
-     "line": "MLH",
-     "agent": "MLHC",
-     "eta": "26/12 0100",
-     "ata": "26/12 0220",
-     "atb": "26/12 1945",
-     "atw": "26/12 2000",
-     "etc": "29/12 0150"
-    },
-    {
-     "name": "CONTSHIP JOY",
-     "line": "MSC",
-     "agent": "MSC EGY",
-     "eta": "25/12 2035",
-     "ata": "27/12 1000",
-     "atb": "27/12 1230",
-     "atw": "27/12 1245",
-     "etc": "29/12 0630"
-    },
     {
      "name": "JORDANIA",
      "line": "MLH",
@@ -39,7 +19,7 @@
      "ata": "27/12 1350",
      "atb": "27/12 1800",
      "atw": "29/12 0045",
-     "etc": ""
+     "etc": "29/12 2115"
     },
     {
      "name": "MSC CHARLOTTE",
@@ -47,9 +27,9 @@
      "agent": "MSC EGY",
      "eta": "27/12 1500",
      "ata": "27/12 1415",
-     "atb": "",
-     "atw": "",
-     "etc": ""
+     "atb": "29/12 1400",
+     "atw": "29/12 1415",
+     "etc": "30/12 0130"
     },
     {
      "name": "GULBENIZ A",
@@ -85,8 +65,8 @@
      "name": "MSC ELEONORA II",
      "line": "MSC",
      "agent": "MSC EGY",
-     "eta": "29/12 AM",
-     "ata": "",
+     "eta": "29/12 1600",
+     "ata": "29/12 1700",
      "atb": "",
      "atw": "",
      "etc": ""
@@ -95,7 +75,17 @@
      "name": "DANIEL A",
      "line": "TRK",
      "agent": "LATT",
-     "eta": "29/12 AM",
+     "eta": "30/12 1200",
+     "ata": "",
+     "atb": "",
+     "atw": "",
+     "etc": ""
+    },
+    {
+     "name": "EGY FUTURE",
+     "line": "MAH",
+     "agent": "MAHONEY",
+     "eta": "30/12 PM",
      "ata": "",
      "atb": "",
      "atw": "",
@@ -228,26 +218,16 @@
    "id": "dekheila",
    "port_id": "alexandria",
    "name_ar": "محطة الدخيلة (ACCH)",
-   "updated": "8:00 AM on 29/12/2026",
+   "updated": "8:00 AM on 30/12/2026",
    "berthed": [
-    {
-     "name": "LOUISE BOR",
-     "line": "BOR",
-     "agent": "B&G",
-     "eta": "27/12 0800",
-     "ata": "27/12 0830",
-     "atb": "27/12 1115",
-     "atw": "27/12 1130",
-     "etc": "27/12 2230"
-    },
     {
      "name": "WAN HAI 511",
      "line": "WHL",
      "agent": "GACE",
      "eta": "29/12 0200",
      "ata": "29/12 0200",
-     "atb": "",
-     "atw": "",
+     "atb": "29/12 1300",
+     "atw": "29/12 1315",
      "etc": ""
     },
     {
@@ -255,6 +235,36 @@
      "line": "COL",
      "agent": "COSCO",
      "eta": "29/12 1500",
+     "ata": "29/12 1500",
+     "atb": "29/12 2100",
+     "atw": "29/12 2115",
+     "etc": ""
+    },
+    {
+     "name": "TB BRIGHT CITY",
+     "line": "MCL",
+     "agent": "FINMAR",
+     "eta": "30/12 1200",
+     "ata": "",
+     "atb": "",
+     "atw": "",
+     "etc": ""
+    },
+    {
+     "name": "MSC ABIDJAN",
+     "line": "MSC",
+     "agent": "MSC EGY",
+     "eta": "30/12 1900",
+     "ata": "",
+     "atb": "",
+     "atw": "",
+     "etc": ""
+    },
+    {
+     "name": "EGY FUTURE",
+     "line": "M.H",
+     "agent": "MAHONY",
+     "eta": "30/12",
      "ata": "",
      "atb": "",
      "atw": "",
@@ -262,27 +272,6 @@
     }
    ],
    "expected": [
-    {
-     "name": "MSC ABIDJAN",
-     "line": "MSC",
-     "agent": "MSC EGY",
-     "eta": "30/12",
-     "ata": ""
-    },
-    {
-     "name": "EGY FUTURE",
-     "line": "M.H",
-     "agent": "MAHONY",
-     "eta": "30/12",
-     "ata": ""
-    },
-    {
-     "name": "TB BRIGHT CITY",
-     "line": "MCL",
-     "agent": "FINMAR",
-     "eta": "30/12 1200",
-     "ata": ""
-    },
     {
      "name": "CHATTANOOGA",
      "line": "ONE",
