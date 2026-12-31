@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T05:56:18Z",
+ "generated_at": "2026-12-31T07:11:49Z",
  "source": {
   "name_ar": "شركة الإسكندرية للحاويات والشحن (ACCH)",
   "url": "https://alexcont.com/berthing-situation/"
@@ -9,46 +9,26 @@
    "id": "alexandria",
    "port_id": "alexandria",
    "name_ar": "محطة الإسكندرية (ACCH)",
-   "updated": "8:00 AM on 30/12/2026",
+   "updated": "8:00 AM on 31/12/2026",
    "berthed": [
-    {
-     "name": "JORDANIA",
-     "line": "MLH",
-     "agent": "MLHC",
-     "eta": "27/12 1600",
-     "ata": "27/12 1350",
-     "atb": "27/12 1800",
-     "atw": "29/12 0045",
-     "etc": "29/12 2115"
-    },
-    {
-     "name": "MSC CHARLOTTE",
-     "line": "MSC",
-     "agent": "MSC EGY",
-     "eta": "27/12 1500",
-     "ata": "27/12 1415",
-     "atb": "29/12 1400",
-     "atw": "29/12 1415",
-     "etc": "30/12 0130"
-    },
     {
      "name": "GULBENIZ A",
      "line": "ARK",
      "agent": "ARKAS EGYPT",
      "eta": "28/12 1000",
      "ata": "28/12 1000",
-     "atb": "",
-     "atw": "",
+     "atb": "30/12 1430",
+     "atw": "30/12 1445",
      "etc": ""
     },
     {
-     "name": "ALBIDDA Author:",
+     "name": "ALBIDDA",
      "line": "MIL",
-     "agent": "MED EGYPT",
+     "agent": "ARKAS EGYPT",
      "eta": "28/12 1200",
-     "ata": "28/12 1130",
-     "atb": "",
-     "atw": "",
+     "ata": "28/12 1245",
+     "atb": "29/12 1400",
+     "atw": "29/12 1415",
      "etc": ""
     },
     {
@@ -62,7 +42,7 @@
      "etc": ""
     },
     {
-     "name": "MSC ELEONORA II",
+     "name": "MSC ELEONORA II Author:",
      "line": "MSC",
      "agent": "MSC EGY",
      "eta": "29/12 1600",
@@ -82,6 +62,26 @@
      "etc": ""
     },
     {
+     "name": "MED TEKIRDAG",
+     "line": "MSC",
+     "agent": "MSC EGY",
+     "eta": "31/12 0700",
+     "ata": "",
+     "atb": "",
+     "atw": "",
+     "etc": ""
+    },
+    {
+     "name": "RACHEL BORCHARD",
+     "line": "BOR",
+     "agent": "B&G",
+     "eta": "31/12 0900",
+     "ata": "",
+     "atb": "",
+     "atw": "",
+     "etc": ""
+    },
+    {
      "name": "EGY FUTURE",
      "line": "MAH",
      "agent": "MAHONEY",
@@ -94,59 +94,31 @@
    ],
    "expected": [
     {
-     "name": "MSC SHEILA F",
-     "line": "MSC",
-     "agent": "MSC EGY",
-     "eta": "30/12",
-     "ata": ""
-    },
-    {
-     "name": "EGY FUTURE",
-     "line": "MAH",
-     "agent": "MAHONEY",
-     "eta": "30/12",
-     "ata": ""
-    },
-    {
      "name": "MEDKON M",
      "line": "MED",
      "agent": "MEDKON EGYPT",
-     "eta": "31/12 0001",
+     "eta": "01/01 0001",
      "ata": ""
     },
     {
-     "name": "RACHEL BORCHARD",
-     "line": "BOR",
-     "agent": "B&G",
-     "eta": "31/12",
-     "ata": ""
-    },
-    {
-     "name": "MED TEKIRDAG",
+     "name": "MED CORLU",
      "line": "MSC",
      "agent": "MSC EGY",
-     "eta": "31/12",
+     "eta": "01/01",
      "ata": ""
     },
     {
-     "name": "MSC BANU III",
+     "name": "MSC SHEILA F",
      "line": "MSC",
      "agent": "MSC EGY",
-     "eta": "31/12",
+     "eta": "02/01",
      "ata": ""
     },
     {
      "name": "MOLIVA",
      "line": "MED",
      "agent": "MEDKON EGYPT",
-     "eta": "02/01 2300",
-     "ata": ""
-    },
-    {
-     "name": "LIONFISH",
-     "line": "MLH",
-     "agent": "MLHC",
-     "eta": "04/01 0800",
+     "eta": "03/01",
      "ata": ""
     },
     {
@@ -160,7 +132,14 @@
      "name": "MEHMET KAHVECI A",
      "line": "ARK",
      "agent": "ARKAS EGYPT",
-     "eta": "06/01 0800",
+     "eta": "05/01 AM",
+     "ata": ""
+    },
+    {
+     "name": "MSC BANU III",
+     "line": "MSC",
+     "agent": "MSC EGY",
+     "eta": "06/01",
      "ata": ""
     },
     {
@@ -171,10 +150,10 @@
      "ata": ""
     },
     {
-     "name": "MARTHA A",
-     "line": "ARK",
-     "agent": "ARKAS EGYPT",
-     "eta": "07/01 AM",
+     "name": "LIONFISH",
+     "line": "MLH",
+     "agent": "MLHC",
+     "eta": "07/01 0800",
      "ata": ""
     },
     {
@@ -192,10 +171,17 @@
      "ata": ""
     },
     {
-     "name": "VIVIEN A",
+     "name": "MARTHA A",
      "line": "ARK",
      "agent": "ARKAS EGYPT",
-     "eta": "10/01 AM",
+     "eta": "09/01 AM",
+     "ata": ""
+    },
+    {
+     "name": "ARK",
+     "line": "ARKAS EGYPT",
+     "agent": "AM",
+     "eta": "10/01",
      "ata": ""
     },
     {
@@ -218,7 +204,7 @@
    "id": "dekheila",
    "port_id": "alexandria",
    "name_ar": "محطة الدخيلة (ACCH)",
-   "updated": "8:00 AM on 30/12/2026",
+   "updated": "8:00 AM on 31/12/2026",
    "berthed": [
     {
      "name": "WAN HAI 511",
@@ -231,13 +217,13 @@
      "etc": ""
     },
     {
-     "name": "SC MEMPHIS",
-     "line": "COL",
-     "agent": "COSCO",
-     "eta": "29/12 1500",
-     "ata": "29/12 1500",
-     "atb": "29/12 2100",
-     "atw": "29/12 2115",
+     "name": "MSC ABIDJAN",
+     "line": "MSC",
+     "agent": "MSC EGY",
+     "eta": "30/12 1900",
+     "ata": "30/12 1700",
+     "atb": "",
+     "atw": "",
      "etc": ""
     },
     {
@@ -245,17 +231,7 @@
      "line": "MCL",
      "agent": "FINMAR",
      "eta": "30/12 1200",
-     "ata": "",
-     "atb": "",
-     "atw": "",
-     "etc": ""
-    },
-    {
-     "name": "MSC ABIDJAN",
-     "line": "MSC",
-     "agent": "MSC EGY",
-     "eta": "30/12 1900",
-     "ata": "",
+     "ata": "30/12 1200",
      "atb": "",
      "atw": "",
      "etc": ""
@@ -264,7 +240,7 @@
      "name": "EGY FUTURE",
      "line": "M.H",
      "agent": "MAHONY",
-     "eta": "30/12",
+     "eta": "31/12 0430",
      "ata": "",
      "atb": "",
      "atw": "",
@@ -273,10 +249,10 @@
    ],
    "expected": [
     {
-     "name": "CHATTANOOGA",
-     "line": "ONE",
-     "agent": "ONEEGY",
-     "eta": "03/01",
+     "name": "TB BRIGHT CITY",
+     "line": "MCL",
+     "agent": "FINMAR",
+     "eta": "02/01 A.M",
      "ata": ""
     },
     {
@@ -298,6 +274,20 @@
      "line": "MOH",
      "agent": "SID",
      "eta": "04/01 AM",
+     "ata": ""
+    },
+    {
+     "name": "CHATTANOOGA",
+     "line": "ONE",
+     "agent": "ONEEGY",
+     "eta": "05/01 0400",
+     "ata": ""
+    },
+    {
+     "name": "LUCY BOR",
+     "line": "BOR",
+     "agent": "B&G",
+     "eta": "05/01",
      "ata": ""
     },
     {
